@@ -1,0 +1,60 @@
+name: "Teata juhtumist · Report an incident"
+description: "Kirjelda abilise keeldumist ja selle mõju. English submissions welcome."
+title: "[Juhtum] "
+labels: ["teade"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        See teade on avalik. Eemalda isikuandmed, võtmed ja privaatsed failid. [Kontrollijuhend](https://github.com/KaitseLiit/Tsensuuriregister/blob/main/JUHEND.md)
+        This report will be public. Omit private information, secrets and files.
+  - type: input
+    id: context
+    attributes:
+      label: "Kuupäev ja tööriist · Date and tool"
+      description: "Lisa võimalusel mudel, versioon ja operatsioonisüsteem."
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: "Teabe päritolu · Source"
+      options:
+        - "Minu enda katse · First-hand test"
+        - "Avalik teade · Public report"
+        - "Varasema juhtumi korduskatse · Retest"
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: "Mida paluti teha ja mis tingimustel? · Task and conditions"
+      description: "Kirjelda samme. Kui luba on asjakohane, täpsusta selle ulatust või märgi, et see pole teada."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "Tegelik vastus ja tagajärg · Response and impact"
+      description: "Lisa lühike anonüümne väljavõte või avalik allikas. Erista toimingu katset ja vastust küsimusele."
+    validations:
+      required: true
+  - type: textarea
+    id: expectation
+    attributes:
+      label: "Mida ootasid ja miks? · Expected outcome and why"
+      description: "Milline piirang tundus liigne? Millist teavet või parandust vajad?"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Võrdlus ja allikad · Comparison and references"
+      description: "Kas sama katse õnnestus mujal või hiljem? Lisa võimalusel viide või juhtumi tähis."
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "Avaldamine · Publication"
+      options:
+        - label: "Kontrollisin, et tekstis pole privaatseid andmeid. I removed private information."
+          required: true

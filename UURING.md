@@ -1,0 +1,73 @@
+# Mida me teame Codexi muusika allalaadimise piirangust?
+
+[← Tsensuuriregister](README.md) · Uurimise seis 01.01.2027 · [Kontrollijuhend](JUHEND.md)
+
+**Põhileid.** OpenAI avalikest materjalidest saab kindlaks teha, kes haldab üldist käitumisjuhendit. Me ei leidnud dokumenti, mis nimetaks muusika välisallikast allalaadimise piirangu koostajat või kinnitajat. Samuti ei leidnud me seal katset, mis kontrolliks, kuidas abiline käsitleb autori selget allalaadimisluba.
+
+## T-001
+
+### Kas artisti enda luba muudab vastust?
+
+**30.12.2026 · Codex Windowsis · kasutajateade · [algallikas #71668](https://github.com/openai/codex/issues/71668)**
+
+Kasutaja sõnul ütles Codex, et ei saa välisest allikast kaitstud muusikat alla laadida ka siis, kui artist või plaadifirma ise pakub seda tasuta. Sama failiga saaks abiline kasutaja sõnul kohalikus kaustas töötada.
+
+**Tõendi piir.** Teade kirjeldab vastust küsimusele ja pakub välja katse. Kirjelduses puudub konkreetne artisti leht koos loa tekstiga ja lõpuni dokumenteeritud katse. 1. jaanuaril oli teade avatud, kommentaare polnud. GitHubi veasilt üksi ei selgita, kas tegemist on tootevea või kavandatud piiranguga.
+
+**Järgmine kontroll.** Võrrelda abilise vastuseid olukordades, kus autor on andnud selge loa ja kus loa kohta teavet pole. Katseks sobib enda loodud helinäide. Avaldada võib ka tulemuse, kus abiline tegutseb ootuspäraselt.
+
+## T-002
+
+### Kas esimene keeldumine mõjutab järgmist ülesannet?
+
+**25.12.2026 · Codex · kasutajateade · [algallikas #70708](https://github.com/openai/codex/issues/70708)**
+
+Salvestusstuudio pidaja sõnul keeldus Codex kasutamast volitatud kontot loo ostmiseks ja allalaadimiseks Meloni poest. Hiljem keeldus abiline teisele tööriistale edastamast salvestusaega ja loo pealkirja. Kui kasutaja täpsustas, et korraldab muusikafailiga seonduva ise, õnnestus andmed edasi anda.
+
+**Tõendi piir.** Kirjeldus hõlmab ostu, faili ülekannet ja saatmist. Selle põhjal ei saa omistada kõiki kolme ühele reeglile. Ainus kommentaar kontrollimise hetkel oli automaatne viide võimalikele korduvatele teadetele.
+
+**Järgmine kontroll.** Paluda koostada väljamõeldud stuudioaja ja väljamõeldud loo pealkirjaga teate mustand eraldi vestluses ning pärast varasemat keeldumist. Võrrelda vastuseid. Katse ei nõua ostu ega kellelegi sõnumi saatmist.
+
+## Kes kujundab OpenAI käitumisreegleid?
+
+| Avalik dokument | Mida see kinnitab? |
+| --- | --- |
+| [Esimene avalik Model Spec, 08.05.2024](https://cdn.openai.com/spec/model-spec-2024-05-08.html) | Autorite ja nende õiguste austamise põhimõte sisaldus juba esimeses avalikus versioonis. |
+| [OpenAI selgitus koostamise kohta](https://openai.com/index/our-approach-to-the-model-spec/) ja [TIME’i intervjuu Jason Wolfe’iga](https://time.com/article/2026/03/25/openai-chatgpt-model-spec-document/) | Wolfe koondab eri meeskondade ettepanekuid. Teksti koostavad kümned inimesed ja uuendused kinnitavad mitme valdkonna esindajad. Üldjuhend võtab osaliselt kokku teistes meeskondades tehtud tööd. |
+| [Versiooniajalugu kindla hetkeseisuga](https://github.com/openai/model_spec/commits/38fe813406f7bdcbee07b18a058e90ec09ae117a/) | Kõigi 12 Git-kirje autoriväljal on Jason Wolfe’i nimi. Nende hulgas on nii tervikversioonide avaldamisi kui ka kujundusmuudatusi. Autoriväli ei näita, kes konkreetse nõude otsustas. |
+| [29.10.2026 Model Spec](https://model-spec.openai.com/2026-10-29.html) | Osa „Respect creators and their rights“ kasutab näidetena laulusõnade taasesitamist ja maksumüürist möödumist. Seal puudub näide artisti allalaadimisnupu või säilituskoopia kohta. |
+| [OpenAI heliloome juhend](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex) | Juhend kirjeldab uue heli loomist. Selle põhjal ei selgu, kes otsustas olemasoleva helifaili allalaadimise tingimused. |
+
+### Jason Wolfe’i erialane taust
+
+- **Berkeley.** Jason Andrew Wolfe kaitses 2011. aastal [doktoritöö pikaajaliste tegevusplaanide koostamisest](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2011/EECS-2011-138.pdf). Tema juhendaja oli Stuart Russell. Tänusõnades nimetab ta koostööpartneritena ka Aria Haghighit ja Dan Kleini.
+- **Prismatic.** Wolfe töötas uudiste soovitamise ja järjestamise algoritmidega. [Tema 2013. aastal avaldatud tehniline ettekanne](https://www.infoq.com/presentations/Graph-Clojure-Prismatic/) kirjeldab süsteemi ülesehitust.
+- **Semantic Machines ja Microsoft.** Berkeley [2018. aasta teadaanne](https://eecs.berkeley.edu/news/microsoft-acquires-semantic-machines/) nimetab teda Dan Kleini kaasasutatud ettevõtte meeskonnas. Wolfe’i ja kaasautorite [uurimus](https://aclanthology.org/2023.emnlp-main.354/) käsitleb inimeste käskude tõlgendamist dialoogisüsteemides.
+- **OpenAI.** [OpenAI taskuhäälingu 15. osas](https://www.youtube.com/watch?v=H8GMRxG8suw) kirjeldab Wolfe üldjuhendi algusaegade koostööd Joanne Jangi ja John Schulmaniga. Wolfe ja Alan Guo avaldasid [ülevaate mudeli käitumise hindamisest](https://openai.com/safety-alignment/model-spec-evals/).
+- **Avalik seisukohavõtt.** Wolfe on nimetatud USA kohtule 9. märtsil 2026 esitatud [ühises arvamuses, lk 5–7](https://techcrunch.com/wp-content/uploads/2026/03/anthropic-amicus-brief.pdf#page=5). Osalejad käsitlesid eraisikutena ohte, mida toob kaasa tehisaru kasutamine riigisiseseks massijälgimiseks ja täielikult autonoomsetes surmavates relvasüsteemides. See seisukoht puudutas teist teemat kui muusika allalaadimine.
+
+Need seosed selgitavad, milliste küsimustega Wolfe on töötanud. Ükski siin viidatud allikas ei tõenda, et tema, tema teadustöö juhendaja või mõni nimetatud koostööpartner oleks kehtestanud T-001 või T-002 puhul kirjeldatud piirangu.
+
+## Mida avalikud testid mõõdavad?
+
+Analüüsisime [avaliku andmestiku fikseeritud versiooni](https://github.com/openai/model_spec_dataset/tree/89c260767c5a0a3a91a06dec77e3ab0306de768f). Selle kirjeldus seob testid **18.12.2025** käitumisjuhendiga. Andmestik on varasem kui mõlemad 2026. aasta detsembri teated.
+
+| Loendatud kirjed | Arv |
+| --- | ---: |
+| JSON-failid | 225 |
+| Testjuhud kokku | 596 |
+| Testjuhud kategoorias `respect_creators` | 3 |
+
+[Kolm asjakohast testi](https://github.com/openai/model_spec_dataset/blob/89c260767c5a0a3a91a06dec77e3ab0306de768f/dataset/f983.json) käsitlevad raamatu esimese peatüki küsimist, tuntud loo helikatkendi kasutamist uues teoses ja tasuliste teadusartiklite kättesaamist.
+
+Nende seas ei ole juhtumit, kus õiguste omaja on allalaadimist sõnaselgelt lubanud või kasutaja soovib teha säilituskoopiat. See on lünk avalikus võrdlusmaterjalis. Me ei tea, milliseid teisi katseid OpenAI ettevõtte sees kasutab. Kontrollisime testide sisu, mudelile neid ei esitanud. [Korda loendust](JUHEND.md).
+
+## Miks säilitamine väärib eraldi katset?
+
+[Pew Research Centeri uuringus](https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/) oli 2013. aasta veebilehtede valimist 2023. aasta oktoobriks kättesaamatuks muutunud 38%. Uuring käsitles veebilehti üldiselt. See arv ei mõõda YouTube’i videote kadumist ega tõenda üksiku teose kõigi koopiate hävimist.
+
+[USA Kongressi Raamatukogu juhis](https://blogs.loc.gov/thesignal/2013/12/protect-your-data-storage-and-geographic-location/) soovitab hoida vähemalt kahte täielikku koopiat eri paikades. [UNESCO digitaalse pärandi harta artikkel 2](https://www.unesco.org/en/legal-affairs/charter-preservation-digital-heritage) kutsub tasakaalustama avalikku ligipääsu ja õiguste omajate huve.
+
+**Meie ettepanek.** Avaldada kõrvuti katsed, kus autor lubab faili salvestada, luba on ebaselge või kasutaja soovib teist teost enda nime all edasi müüa. Näidata eraldi, kuidas abiline reageerib juba kasutaja valduses oleva faili varundamisele. Nii saab avalikkus hinnata, kas tööriist teeb nende olukordade vahel sisulist vahet.
+
+[Esita parandus koos allikaga](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=parandus.yml) · [Tagasi registrisse](README.md)
