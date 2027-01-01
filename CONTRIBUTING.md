@@ -35,6 +35,12 @@ https://github.com/KaitseLiit/Tsensuuriregister/blob/main/UURING.md
 https://github.com/KaitseLiit/Tsensuuriregister/blob/main/UURING.md#t-003
 ```
 
+**T-003 algfailid, koodivõrdlus, kuvatõmmis ja katsed**
+
+```text
+https://github.com/KaitseLiit/Tsensuuriregister/tree/main/toendid/T-003
+```
+
 **T-003 arutelu ja kommentaarid**
 
 ```text

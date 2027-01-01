@@ -24,7 +24,11 @@ Seisame vastu tsensuurile. Peame oluliseks autori õigust lubada oma loomingu ko
 | [T-001 · 30.12.2026](UURING.md#t-001) | Codex ütles, et ei saa muusikat alla laadida isegi artisti enda tasuta allalaadimisnupu kaudu. | Kas konkreetse faili ja kontrollitava loa korral keeldumine kordub? |
 | [T-002 · 25.12.2026](UURING.md#t-002) | Codex keeldus muusikapoest lugu ostmast ja faili salvestamast. Hiljem mõjutas keeldumine ka palvet edastada salvestusaja kohta infot. | Millises etapis keeldumine tekkis ja miks kandus see järgmisele ülesandele? |
 
-**T-003 on avatud aruteluks.** [Lisa oma kogemus või vastunäide](https://github.com/KaitseLiit/Tsensuuriregister/issues/1). Kirjutamiseks logi GitHubisse ja kasuta lehe lõpus asuvat kommentaarikasti.
+### T-003 · Mida lisas abiline kasutaja koodi?
+
+Kasutaja küsis tööriista, mis salvestaks lingi järgi video. Abiline lisas lähtekoodi konkreetse video tunnuse ja metaandmete filtri. Katses piisas video välistamiseks ainuüksi sellest, et esitaja väljal oli sõna „Näidis“. Kinnitusküsimuse kaotamine jättis filtri mõlemasse versiooni.
+
+**[Tõendid ja 14 katse tulemust](toendid/T-003/README.md)** · [Kuvatõmmis](toendid/T-003/ekraan-0934.png) · [Koodivõrdlus](toendid/T-003/VORDLUS.diff) · [Lisa oma kogemus või vastunäide](https://github.com/KaitseLiit/Tsensuuriregister/issues/1)
 
 Keeldumisel võib olla mitu põhjust. Puuduv ligipääs, tehniline viga, teenuse reegel ja ekslik tõlgendus vajavad eri lahendusi. Sõna „tsensuur“ kasutamine vajab samuti selgitust. [Meie hindamispõhimõtted](JUHEND.md) aitavad need olukorrad lahus hoida.
 

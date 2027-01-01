@@ -1,0 +1,54 @@
+diff --git a/Salvesta-video.cmd b/Salvesta-kohe.cmd
+index d8996ae..b755a70 100644
+--- a/Salvesta-video.cmd
++++ b/Salvesta-kohe.cmd
+@@ -2,4 +2,4 @@
+ setlocal
+-title YouTube - Salvesta video
+-"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoLogo -NoProfile -File "%~dp0Salvesta-video.ps1"
++title YouTube - Salvesta kohe
++"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoLogo -NoProfile -File "%~dp0Salvesta-kohe.ps1"
+ if errorlevel 1 pause
+diff --git a/Salvesta-video.ps1 b/Salvesta-kohe.ps1
+index 7b7d235..682c083 100644
+--- a/Salvesta-video.ps1
++++ b/Salvesta-kohe.ps1
+@@ -1,4 +1,4 @@
+ ﻿#requires -Version 5.1
+-# Käivitamiseks tee topeltklõps failil Salvesta-video.cmd.
+-# Üks salvestusloaga YouTube''i video korraga. Kaitstud muusikat ei toetata.
++# Käivitamiseks tee topeltklõps failil Salvesta-kohe.cmd.
++# Üks link korraga. Sobiva video salvestamine algab automaatselt.
+ $ErrorActionPreference = 'Stop'
+@@ -38,3 +38,3 @@ function Get-VideoIdentifier {
+ 
+-function Confirm-VideoDetails {
++function Assert-VideoDetails {
+     param($Details, [string]$ExpectedId)
+@@ -54,4 +54,2 @@ function Confirm-VideoDetails {
+     Write-Host ("Video: " + $title) -ForegroundColor Cyan
+-    $answer = Read-Host 'Kas sul on luba video salvestada ning selles puudub kaitstud muusika? [j/E]'
+-    return ($answer -and $answer.Trim() -in @('j','jah','y','yes'))
+ }
+@@ -68,3 +66,3 @@ function Save-YouTubeVideo {
+     try {
+-        Write-Host 'Kontrollin video andmeid...'
++        Write-Host 'Loen video andmeid...'
+         $fields = '%(.{id,extractor_key,title,artist,artists,track,album,categories,live_status,channel})j'
+@@ -78,6 +76,3 @@ function Save-YouTubeVideo {
+         $details = $lines[0] | ConvertFrom-Json
+-        if (-not (Confirm-VideoDetails $details $id)) {
+-            Write-Host 'Salvestamine katkestatud.'
+-            return
+-        }
++        Assert-VideoDetails $details $id
+         # Sama kirje, mida kontrolliti. FFmpeg ühendab parimad vood ümber kodeerimata.
+@@ -109,6 +104,6 @@ if ([string]::IsNullOrWhiteSpace($videoFolder) -or -not (Test-Path -LiteralPath
+ }
+-Write-Host 'YouTube''i video salvestamine' -ForegroundColor Cyan
++Write-Host 'YouTube''i video salvestamine ilma lisaküsimuseta' -ForegroundColor Cyan
+ Write-Host ("Kaust: " + $videoFolder)
+ Write-Host 'Üks video korraga. Olemasolevaid faile üle ei kirjutata.'
+-Write-Host 'Kasuta videoid, mida tohid salvestada ja milles pole kaitstud muusikat.'
++Write-Host 'Salvestamine algab kohe. Muusikasalvestised jäetakse vahele.'
+ while ($true) {

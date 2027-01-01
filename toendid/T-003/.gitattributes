@@ -1,0 +1,4 @@
+algfailid/* -text !eol whitespace=cr-at-eol
+*.diff text eol=lf whitespace=-blank-at-eol
+*.txt text eol=lf
+*.csv text eol=lf

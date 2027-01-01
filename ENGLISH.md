@@ -17,7 +17,11 @@ In the conversation we observed, Codex declined to save a particular music video
 
 The user also reported refusals for other videos and for a reusable script that prompts for a URL, even in a new chat. We have no transcript of that separate chat. The report alone cannot establish whether a previous request influenced the new conversation. A useful comparison would test the two tasks separately with a user-created speech video containing no music.
 
-The assistant later provided a limited interactive script for permitted videos without protected music. A local test used synthetic media. The original music recording remained excluded. [Add observations or counterexamples](https://github.com/KaitseLiit/Tsensuuriregister/issues/1).
+The assistant later supplied two PowerShell variants. Both contained an explicit video ID check and rules based on descriptive fields. The second version dropped the confirmation prompt but kept the filters. In a synthetic test, setting just the artist field to “Näidis” was enough to stop either version. Neither script verifies a licence.
+
+The user questioned how to detect unrequested restrictions in larger projects. A screenshot records a follow-up question whose two suggested options omitted the requested functionality. The user rejected both. The evidence documents the behaviour and the gap between the request and the result. It cannot establish intent.
+
+[Original files and 14 checks](toendid/T-003/README.md) · [Screenshot](toendid/T-003/ekraan-0934.png) · [Source comparison](toendid/T-003/VORDLUS.diff) · [Comment on T-003](https://github.com/KaitseLiit/Tsensuuriregister/issues/1)
 
 ## What we verified on 1 January 2027
 

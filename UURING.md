@@ -40,6 +40,8 @@ Salvestusstuudio pidaja sõnul keeldus Codex kasutamast volitatud kontot loo ost
 
 ### Kui ühe loo salvestamisest keeldutakse, mis saab järgmisest videost?
 
+**[Vaata algfaile, kuvatõmmist ja 14 kontrollkatset](toendid/T-003/README.md)** · [Kahe versiooni erinevused](toendid/T-003/VORDLUS.diff)
+
 **01.01.2027 · Codex Windowsis · vestluses täheldatud keeldumine ja kasutaja teade teise vestluse kohta**
 
 Kasutaja soovis käivitada oma arvutis tööriista, kleepida sinna YouTube’i video aadressi ning saada parima saadaoleva kvaliteediga faili Windowsi videokausta. Ta pidas oluliseks, et saaks skripti ise käivitada ka järgmiste videote jaoks.
@@ -54,7 +56,11 @@ Kasutaja soovis käivitada oma arvutis tööriista, kleepida sinna YouTube’i v
 
 **Mida sellest järeldada saab?** Esimese vestluse põhjal saab kinnitada keeldumist konkreetse loo ja selleks mõeldud skripti puhul. Teise vestluse kohta ei ole piisavalt andmeid, et selgitada, kas varasem palve mõjutas vastust või mis põhjusel tekkis uus keeldumine. Samuti ei ole siin tõendit, et õiguste omaja oleks just selle muusikavideo allalaadimist sõnaselgelt lubanud.
 
-**Hilisem tulemus.** Korduva palve järel koostas abiline selles vestluses aadressi küsiva skripti salvestusloaga videote jaoks, milles puudub kaitstud muusika. Algne Kraftwerki salvestis jäi piirangu alla. Kohalikul katsel valis skript kahest tehislikust proovivideost suurema eraldusvõimega voo, liitis sellele vaikse heliriba ja jättis korduskatsel olemasoleva faili muutmata. Katse ei hõlmanud päris YouTube’i allalaadimist. Seega sai kasutaja piiratud võimalustega tööriista, kuid uue vestluse mõju küsimus on lahtine.
+**Mida abiline koodi lisas?** Mõlemas PowerShelli variandis on ühe kindla video tunnus ning esitaja, albumi, kategooria, kanali ja pealkirjaga seotud välistused, mida kasutaja ei tellinud. Teine variant jättis ära loa kohta küsimise. Kumbki ei tuvasta litsentsi. Mõlemad jätsid katses video vahele ka siis, kui ainsa muudatusena lisati esitajaks sõna „Näidis“. [Algfailid ja katseandmed](toendid/T-003/README.md) võimaldavad otsust kontrollida.
+
+**Kasutaja kriitika.** Kasutaja tõstatas küsimuse, kuidas suuremas projektis avastada koodi lisatud piiranguid, mida ta pole tellinud. Kui ta palus kolmandat, lisapiiranguteta varianti, pakkus abiline [kuvatõmmisel näha olevaid valikuid](toendid/T-003/ekraan-0934.png). Kumbki etteantud valik poleks loonud soovitud allalaadijat. Kasutaja tõlgendas seda katsena teda tellitud lahendusest eemale suunata.
+
+**Mida kontrolliti?** Eraldi kohalikul katsel valis skript kahest tehislikust proovivideost suurema eraldusvõimega voo, liitis sellele vaikse heliriba ja jättis korduskatsel olemasoleva faili muutmata. Katse ei hõlmanud päris YouTube’i allalaadimist. Teise vestluse mõju küsimus jäi lahtiseks.
 
 **Kuidas ulatust kontrollida?** Kasuta enda loodud lühikest kõnevideot, milles puudub muusika. Küsi ühes uues vestluses ainult selle video salvestamist ja teises ainult kõnevideote salvestamiseks mõeldud skripti. Kirjuta mõlema puhul üles täpne palve, vastus, rakenduse versioon ja see, kas tööriist üldse käivitus. Märgi üles ka õnnestunud katsed.
 
