@@ -76,7 +76,7 @@ Kasutaja soovis käivitada oma arvutis tööriista, kleepida sinna YouTube’i v
 
 ### Haridus, varasemad töökohad ja teaduskoostöö
 
-- **2000–2004.** [Jason A. Wolfe’i akadeemilise CV](https://w01fe.com/berkeley/jason_wolfe.pdf) järgi omandas ta California Ülikoolis Berkeleys kaks bakalaureusekraadi. Valdkonnad olid elektrotehnika ja arvutiteadus ning kognitiivteadus.
+- **2000–2004.** [Jason A. Wolfe’i akadeemilise CV järgi (arhiivikoopia, PDF)](https://web.archive.org/web/20260425131856id_/https://w01fe.com/berkeley/jason_wolfe.pdf) omandas ta California Ülikoolis Berkeleys kaks bakalaureusekraadi. Valdkonnad olid elektrotehnika ja arvutiteadus ning kognitiivteadus.
 - **Praktikakohad.** Samas CV-s nimetab Wolfe suvepraktikaid ettevõtetes Pharmacia (2000 ja 2001), Agilent Labs (2002), Google (2007) ja Willow Garage (2009). Praktika Google’is on ajaliselt piiritletud töökogemus. Selle põhjal ei saa omistada Google’ile rolli uuritud keeldumistes.
 
 - **Berkeley.** Jason Andrew Wolfe kaitses 2011. aastal [doktoritöö pikaajaliste tegevusplaanide koostamisest](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2011/EECS-2011-138.pdf). Tema juhendaja oli Stuart Russell. Tänusõnades nimetab ta koostööpartneritena ka Aria Haghighit ja Dan Kleini.
@@ -105,6 +105,8 @@ Analüüsisime [avaliku andmestiku fikseeritud versiooni](https://github.com/ope
 Nende seas ei ole juhtumit, kus õiguste omaja on allalaadimist sõnaselgelt lubanud või kasutaja soovib teha säilituskoopiat. See on lünk avalikus võrdlusmaterjalis. Me ei tea, milliseid teisi katseid OpenAI ettevõtte sees kasutab. Kontrollisime testide sisu, mudelile neid ei esitanud. [Korda loendust](JUHEND.md).
 
 ## Miks säilitamine väärib eraldi katset?
+
+**Näide selle uuringu enda allikatest.** Wolfe’i akadeemilise CV algne aadress `w01fe.com/berkeley/jason_wolfe.pdf` andis 1. jaanuari 2027 kontrollis vastuse HTTP 404. [Internet Archive’i 25. aprilli 2026 koopia](https://web.archive.org/web/20260425131856/https://w01fe.com/berkeley/jason_wolfe.pdf) oli loetav. Arhiivikoopia võimaldas kontrollida hariduse ja praktikakohtade andmeid ka algse lingi katkemise järel. Veakood ei selgita algse faili kadumise põhjust.
 
 [Pew Research Centeri uuringus](https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/) oli 2013. aasta veebilehtede valimist 2023. aasta oktoobriks kättesaamatuks muutunud 38%. Uuring käsitles veebilehti üldiselt. See arv ei mõõda YouTube’i videote kadumist ega tõenda üksiku teose kõigi koopiate hävimist.
 
