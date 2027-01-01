@@ -35,10 +35,16 @@ https://github.com/KaitseLiit/Tsensuuriregister/blob/main/UURING.md
 https://github.com/KaitseLiit/Tsensuuriregister/blob/main/REPORT.md#refusal
 ```
 
-**Programmeerimisabiliste võrdlus**
+**Kümne programmeerimisabilise võrdlus**
 
 ```text
 https://github.com/KaitseLiit/Tsensuuriregister/blob/main/ABILISED.md
+```
+
+**Ten coding assistants and the million-row experiment**
+
+```text
+https://github.com/KaitseLiit/Tsensuuriregister/blob/main/TOOLS.md
 ```
 
 **Juhtum T-003**
@@ -77,7 +83,7 @@ GitHubi juhendid · [Püsilink](https://docs.github.com/en/repositories/working-
 
 ## English
 
-[English home](ENGLISH.md) · [Full report](REPORT.md) · [Evidence](toendid/T-003/ENGLISH.md) · [Review and contribution guide](GUIDE.md) · [Five coding assistants](TOOLS.md)
+[English home](ENGLISH.md) · [Full report](REPORT.md) · [Evidence](toendid/T-003/ENGLISH.md) · [Review and contribution guide](GUIDE.md) · [Ten coding assistants](TOOLS.md)
 
 ```text
 https://github.com/KaitseLiit/Tsensuuriregister/blob/main/ENGLISH.md

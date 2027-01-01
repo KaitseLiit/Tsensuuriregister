@@ -2,7 +2,7 @@
 
 **Tsensuuriregister** on sõltumatu kodanikualgatus, mis dokumenteerib tehisaru tööriistade piiranguid ja võimalikku tsensuuri.
 
-**[Uuring](UURING.md) · [Programmeerimisabiliste võrdlus](ABILISED.md) · [Arutelu](https://github.com/KaitseLiit/Tsensuuriregister/issues/1) · [Teata juhtumist](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=juhtum.yml) · [Kaastöö](CONTRIBUTING.md) · [English](ENGLISH.md)**
+**[Uuring](UURING.md) · [10 programmeerimisabilist](ABILISED.md) · [Arutelu](https://github.com/KaitseLiit/Tsensuuriregister/issues/1) · [Teata juhtumist](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=juhtum.yml) · [Kaastöö](CONTRIBUTING.md) · [English](ENGLISH.md)**
 
 Registri jagamiseks kopeeri allolev aadress. Uuringu, juhtumi T-003 ja arutelu otselingid leiad [jagamisjuhendist](CONTRIBUTING.md).
 
@@ -13,6 +13,12 @@ https://github.com/KaitseLiit/Tsensuuriregister
 > Kui muusik paneb oma lehele nupu „Laadi alla“, on ta kasutajale midagi öelnud. Kui abiline vastab „Ma ei saa“, on meil õigus küsida, kelle otsust ta täidab.
 
 Seisame vastu tsensuurile. Peame oluliseks autori õigust lubada oma loomingu kopeerimist, inimese õigust kasutada tööriistu ja võimalust säilitada kultuuripärandit. Kui teenus sekkub, peab ta oskama oma otsust põhjendada ja eksimust parandada.
+
+## Kuidas märgata, et programm teeb midagi muud kui telliti?
+
+Meie katses jäi miljonist reast alles täpselt miljon. Ometi ei leidnud kataloog pärast üht teisendust enam 100 000 rea tunnuseid. Muudatuse valisime katses ise. [Vaata, miks ridade loendamisest ei piisanud](ABILISED.md#miljon-rida).
+
+[Kümme programmeerimisabilist](ABILISED.md#kümme-valikut) · [Linuxi valikud](ABILISED.md#linux) · [Kelle kaitseks tingimus lisati?](ABILISED.md#kelle-kaitseks)
 
 ## Esimesed juhtumid
 

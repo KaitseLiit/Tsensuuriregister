@@ -1,8 +1,14 @@
 # When an artist says yes, why does an assistant say no?
 
-[Full report](REPORT.md) · [Five coding assistants](TOOLS.md) · [Review guide](GUIDE.md) · [Report an incident](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=juhtum.yml) · [Eesti keeles](README.md)
+[Full report](REPORT.md) · [Ten coding assistants](TOOLS.md) · [Review guide](GUIDE.md) · [Report an incident](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=juhtum.yml) · [Eesti keeles](README.md)
 
 **Tsensuuriregister** is an independent Estonian project documenting restrictions and possible censorship in AI tools. We advocate for creators who want their work to circulate, for users who rely on software to carry out their decisions, and for preservation of digital culture.
+
+## How can you spot a program doing something you never asked for?
+
+Our test started with a million rows and finished with exactly a million. Yet a single conversion broke catalogue lookups for 100,000 rows. We chose the conversion ourselves. [See why counting rows missed the damage](TOOLS.md#one-million-rows).
+
+[Ten coding assistants](TOOLS.md#ten-options) · [Linux options](TOOLS.md#linux) · [Who benefits from a restriction?](TOOLS.md#who-benefits)
 
 ## Would you trust this assistant with a larger project?
 
