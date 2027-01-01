@@ -1,15 +1,23 @@
 # When an artist says yes, why does an assistant say no?
 
-[Estonian home page](README.md) · [Evidence and sources](UURING.md) · [Report an incident](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=juhtum.yml)
+[Estonian home page](README.md) · [Evidence and sources](UURING.md) · [Comment on T-003](https://github.com/KaitseLiit/Tsensuuriregister/issues/1) · [Report an incident](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=juhtum.yml) · [Contribute](CONTRIBUTING.md)
 
 **Tsensuuriregister** is an independent Estonian project documenting restrictions and possible censorship in AI tools. We advocate for creators who want their work to circulate, for users who rely on software to carry out their decisions, and for preservation of digital culture.
 
-## Two reports worth testing
+## Three reports worth testing
 
 - [Codex issue #71668](https://github.com/openai/codex/issues/71668) describes an assistant saying it could not download music even if the artist provided a free download button. The report proposes a test. It does not document a completed test with a specific artist and permission statement.
 - [Codex issue #70708](https://github.com/openai/codex/issues/70708) describes a rejected purchase and download through a music store. The user reports that the refusal affected a later request to pass along recording session details.
 
-Both are user reports. We have not independently reproduced either incident. Neither establishes the intent of the people who designed the product.
+The first two entries are public user reports. We have not independently reproduced either incident.
+
+### [T-003 · Does one music refusal affect unrelated videos?](UURING.md#t-003)
+
+In the conversation we observed, Codex declined to save a particular music video and to write a `yt-dlp` script for that recording. The software was installed. The assistant stopped before attempting a download.
+
+The user also reported refusals for other videos and for a reusable script that prompts for a URL, even in a new chat. We have no transcript of that separate chat. The report alone cannot establish whether a previous request influenced the new conversation. A useful comparison would test the two tasks separately with a user-created speech video containing no music.
+
+The assistant later provided a limited interactive script for permitted videos without protected music. A local test used synthetic media. The original music recording remained excluded. [Add observations or counterexamples](https://github.com/KaitseLiit/Tsensuuriregister/issues/1).
 
 ## What we verified on 1 January 2027
 

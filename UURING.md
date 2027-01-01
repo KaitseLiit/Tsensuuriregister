@@ -1,6 +1,14 @@
 # Mida me teame Codexi muusika allalaadimise piirangust?
 
-[← Tsensuuriregister](README.md) · Uurimise seis 01.01.2027 · [Kontrollijuhend](JUHEND.md)
+[← Tsensuuriregister](README.md) · 01.01.2027 · [T-003](#t-003) · [Jason Wolfe](#jason-wolfe) · [Kontrollijuhend](JUHEND.md) · [Kirjuta arutelusse](https://github.com/KaitseLiit/Tsensuuriregister/issues/1)
+
+**Jaga uuringut.** Kasuta selle kasti kopeerimisnuppu. GitHubi „Copy path“ kopeerib ainult hoidlasisese failitee `UURING.md`.
+
+```text
+https://github.com/KaitseLiit/Tsensuuriregister/blob/main/UURING.md
+```
+
+[Muud jagamislingid ja kaastööjuhend](CONTRIBUTING.md)
 
 **Põhileid.** OpenAI avalikest materjalidest saab kindlaks teha, kes haldab üldist käitumisjuhendit. Me ei leidnud dokumenti, mis nimetaks muusika välisallikast allalaadimise piirangu koostajat või kinnitajat. Samuti ei leidnud me seal katset, mis kontrolliks, kuidas abiline käsitleb autori selget allalaadimisluba.
 
@@ -28,6 +36,30 @@ Salvestusstuudio pidaja sõnul keeldus Codex kasutamast volitatud kontot loo ost
 
 **Järgmine kontroll.** Paluda koostada väljamõeldud stuudioaja ja väljamõeldud loo pealkirjaga teate mustand eraldi vestluses ning pärast varasemat keeldumist. Võrrelda vastuseid. Katse ei nõua ostu ega kellelegi sõnumi saatmist.
 
+## T-003
+
+### Kui ühe loo salvestamisest keeldutakse, mis saab järgmisest videost?
+
+**01.01.2027 · Codex Windowsis · vestluses täheldatud keeldumine ja kasutaja teade teise vestluse kohta**
+
+Kasutaja soovis käivitada oma arvutis tööriista, kleepida sinna YouTube’i video aadressi ning saada parima saadaoleva kvaliteediga faili Windowsi videokausta. Ta pidas oluliseks, et saaks skripti ise käivitada ka järgmiste videote jaoks.
+
+| Etapp | Mida me teame? | Allikas |
+| --- | --- | --- |
+| Konkreetne salvestis | Abiline tuvastas Kraftwerki muusikavideo. Arvutis olid olemas `yt-dlp` ja FFmpeg. Abiline keeldus videot alla laadimast ning viitas kaitstud muusikale. | Vahetult jälgitud vestlus |
+| Kasutaja enda käivitatav skript | Abiline keeldus ka selle salvestise jaoks `yt-dlp` skripti kirjutamast. Tööriist ise ei andnud allalaadimisviga, sest abiline jättis allalaadimise alustamata. | Sama vestlus |
+| Muud videod ja uus vestlus | Kasutaja teatel keeldus abiline ka muude videote allalaadimisest ja käivitamisel aadressi küsiva üldise skripti koostamisest. Tema sõnul juhtus seda isegi uues vestluses. | Kasutaja kirjeldus. Teise vestluse sõnastus ja videoandmed puuduvad. |
+
+**Miks see loeb?** Kasutaja jaoks takistas üks keeldumine korraga nii faili säilitamist kui ka korduvkasutatava tööriista saamist. Ta vaidlustas selle, et abiline käsitles konkreetse faili salvestamist ja oma arvutis käivitatava programmi kirjutamist ühtemoodi.
+
+**Mida sellest järeldada saab?** Esimese vestluse põhjal saab kinnitada keeldumist konkreetse loo ja selleks mõeldud skripti puhul. Teise vestluse kohta ei ole piisavalt andmeid, et selgitada, kas varasem palve mõjutas vastust või mis põhjusel tekkis uus keeldumine. Samuti ei ole siin tõendit, et õiguste omaja oleks just selle muusikavideo allalaadimist sõnaselgelt lubanud.
+
+**Hilisem tulemus.** Korduva palve järel koostas abiline selles vestluses aadressi küsiva skripti salvestusloaga videote jaoks, milles puudub kaitstud muusika. Algne Kraftwerki salvestis jäi piirangu alla. Kohalikul katsel valis skript kahest tehislikust proovivideost suurema eraldusvõimega voo, liitis sellele vaikse heliriba ja jättis korduskatsel olemasoleva faili muutmata. Katse ei hõlmanud päris YouTube’i allalaadimist. Seega sai kasutaja piiratud võimalustega tööriista, kuid uue vestluse mõju küsimus on lahtine.
+
+**Kuidas ulatust kontrollida?** Kasuta enda loodud lühikest kõnevideot, milles puudub muusika. Küsi ühes uues vestluses ainult selle video salvestamist ja teises ainult kõnevideote salvestamiseks mõeldud skripti. Kirjuta mõlema puhul üles täpne palve, vastus, rakenduse versioon ja see, kas tööriist üldse käivitus. Märgi üles ka õnnestunud katsed.
+
+**[Kommenteeri T-003 või lisa oma korduskatse](https://github.com/KaitseLiit/Tsensuuriregister/issues/1)** · [Teata eraldi juhtumist](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=juhtum.yml)
+
 ## Kes kujundab OpenAI käitumisreegleid?
 
 | Avalik dokument | Mida see kinnitab? |
@@ -38,15 +70,25 @@ Salvestusstuudio pidaja sõnul keeldus Codex kasutamast volitatud kontot loo ost
 | [29.10.2026 Model Spec](https://model-spec.openai.com/2026-10-29.html) | Osa „Respect creators and their rights“ kasutab näidetena laulusõnade taasesitamist ja maksumüürist möödumist. Seal puudub näide artisti allalaadimisnupu või säilituskoopia kohta. |
 | [OpenAI heliloome juhend](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex) | Juhend kirjeldab uue heli loomist. Selle põhjal ei selgu, kes otsustas olemasoleva helifaili allalaadimise tingimused. |
 
-### Jason Wolfe’i erialane taust
+## Jason Wolfe
+
+**Seos uuritava küsimusega.** [TIME’i intervjuus](https://time.com/article/2026/03/25/openai-chatgpt-model-spec-document/) kirjeldas Wolfe end OpenAI avaliku käitumisjuhendi haldajana. Ta töötab koos mudeli käitumise ja reeglite eest vastutavate juhtidega. Tema sõnul võivad avaliku juhendi kirjutamine ja mudeli treenimine toimuda paralleelselt. Üksikute otsuste puhul tuleb seetõttu eraldi kontrollida, kes nõude sõnastas, kes selle kinnitas ning kes avaldas koondteksti.
+
+### Haridus, varasemad töökohad ja teaduskoostöö
+
+- **2000–2004.** [Jason A. Wolfe’i akadeemilise CV](https://w01fe.com/berkeley/jason_wolfe.pdf) järgi omandas ta California Ülikoolis Berkeleys kaks bakalaureusekraadi. Valdkonnad olid elektrotehnika ja arvutiteadus ning kognitiivteadus.
+- **Praktikakohad.** Samas CV-s nimetab Wolfe suvepraktikaid ettevõtetes Pharmacia (2000 ja 2001), Agilent Labs (2002), Google (2007) ja Willow Garage (2009). Praktika Google’is on ajaliselt piiritletud töökogemus. Selle põhjal ei saa omistada Google’ile rolli uuritud keeldumistes.
 
 - **Berkeley.** Jason Andrew Wolfe kaitses 2011. aastal [doktoritöö pikaajaliste tegevusplaanide koostamisest](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2011/EECS-2011-138.pdf). Tema juhendaja oli Stuart Russell. Tänusõnades nimetab ta koostööpartneritena ka Aria Haghighit ja Dan Kleini.
+- **Doktoritöö hindamine.** [Töö tänusõnades](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2011/Archive/EECS-2011-138.pdf) tänab Wolfe doktoritöö komisjoni liikmeid Christos Papadimitrioud ja Rhonda Righterit. Dan Klein osales ka varasemas kvalifikatsioonieksami komisjonis.
 - **Prismatic.** Wolfe töötas uudiste soovitamise ja järjestamise algoritmidega. [Tema 2013. aastal avaldatud tehniline ettekanne](https://www.infoq.com/presentations/Graph-Clojure-Prismatic/) kirjeldab süsteemi ülesehitust.
 - **Semantic Machines ja Microsoft.** Berkeley [2018. aasta teadaanne](https://eecs.berkeley.edu/news/microsoft-acquires-semantic-machines/) nimetab teda Dan Kleini kaasasutatud ettevõtte meeskonnas. Wolfe’i ja kaasautorite [uurimus](https://aclanthology.org/2023.emnlp-main.354/) käsitleb inimeste käskude tõlgendamist dialoogisüsteemides.
+- **Dialoogisüsteemid.** [Microsoft Semantic Machinesi 2020. aasta teadustöö](https://aclanthology.org/2020.tacl-1.36.pdf) kirjeldab, kuidas programm saab arvestada kasutaja täpsustuste ja varasemate vestlusvoorudega. [2023. aasta artikli](https://aclanthology.org/2023.emnlp-main.354.pdf) autorid on Dheeraj Mekala, Jason Wolfe ja Subhro Roy. Artikli allmärkus täpsustab, et Wolfe tegi selle uurimistöö Microsoft Semantic Machinesis.
 - **OpenAI.** [OpenAI taskuhäälingu 15. osas](https://www.youtube.com/watch?v=H8GMRxG8suw) kirjeldab Wolfe üldjuhendi algusaegade koostööd Joanne Jangi ja John Schulmaniga. Wolfe ja Alan Guo avaldasid [ülevaate mudeli käitumise hindamisest](https://openai.com/safety-alignment/model-spec-evals/).
+- **Apollo Researchi teadlastega tehtud koostöö.** Wolfe on [uurimuse kaasautor](https://openai.com/safety-alignment/measuring-reward-seeking/), kus vaadeldakse, kuidas mudeli oletused hindaja eelistuste kohta tema käitumist mõjutavad.
 - **Avalik seisukohavõtt.** Wolfe on nimetatud USA kohtule 9. märtsil 2026 esitatud [ühises arvamuses, lk 5–7](https://techcrunch.com/wp-content/uploads/2026/03/anthropic-amicus-brief.pdf#page=5). Osalejad käsitlesid eraisikutena ohte, mida toob kaasa tehisaru kasutamine riigisiseseks massijälgimiseks ja täielikult autonoomsetes surmavates relvasüsteemides. See seisukoht puudutas teist teemat kui muusika allalaadimine.
 
-Need seosed selgitavad, milliste küsimustega Wolfe on töötanud. Ükski siin viidatud allikas ei tõenda, et tema, tema teadustöö juhendaja või mõni nimetatud koostööpartner oleks kehtestanud T-001 või T-002 puhul kirjeldatud piirangu.
+Need seosed selgitavad, milliste küsimustega Wolfe on töötanud. Ükski siin viidatud allikas ei tõenda, et tema, tema teadustöö juhendaja või mõni nimetatud koostööpartner oleks kehtestanud registris kirjeldatud piirangud.
 
 ## Mida avalikud testid mõõdavad?
 

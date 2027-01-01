@@ -2,7 +2,13 @@
 
 **Tsensuuriregister** on sõltumatu kodanikualgatus, mis dokumenteerib tehisaru tööriistade piiranguid ja võimalikku tsensuuri.
 
-[Teata juhtumist](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=juhtum.yml) · [Loe uuringut](UURING.md) · [Kontrolli ise](JUHEND.md) · [Teata veast](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=parandus.yml) · [English](ENGLISH.md)
+**[Loe uuringut](UURING.md) · [Kirjuta arutelusse](https://github.com/KaitseLiit/Tsensuuriregister/issues/1) · [Teata juhtumist](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=juhtum.yml) · [Paku muudatust](CONTRIBUTING.md) · [English](ENGLISH.md)**
+
+Registri jagamiseks kopeeri allolev aadress. Uuringu, juhtumi T-003 ja arutelu otselingid leiad [jagamisjuhendist](CONTRIBUTING.md).
+
+```text
+https://github.com/KaitseLiit/Tsensuuriregister
+```
 
 > Kui muusik paneb oma lehele nupu „Laadi alla“, on ta kasutajale midagi öelnud. Kui abiline vastab „Ma ei saa“, on meil õigus küsida, kelle otsust ta täidab.
 
@@ -10,12 +16,15 @@ Seisame vastu tsensuurile. Peame oluliseks autori õigust lubada oma loomingu ko
 
 ## Esimesed juhtumid
 
-Ülevaade 1. jaanuari 2027 seisuga. Mõlemad sissekanded põhinevad avalikel kasutajateadetel. Kumbagi pole siin sõltumatult korratud.
+Ülevaade 1. jaanuari 2027 seisuga. T-001 ja T-002 põhinevad avalikel veateadetel. T-003 allikad on üks vahetult jälgitud vestlus ja kasutaja kirjeldus teisest vestlusest.
 
 | Tähis | Mida kasutaja kirjeldas? | Mida veel kontrollida? |
 | --- | --- | --- |
+| [T-003 · 01.01.2027](UURING.md#t-003) | Abiline keeldus muusikavideot salvestamast ja selleks skripti kirjutamast. Kasutaja sõnul keeldus abiline ka uues vestluses muude videote salvestamisest ja üldise `yt-dlp` skripti tegemisest. | Kas keeldumine kordub kasutaja enda kõnevideo puhul, kui varasemat muusikapalvet pole? |
 | [T-001 · 30.12.2026](UURING.md#t-001) | Codex ütles, et ei saa muusikat alla laadida isegi artisti enda tasuta allalaadimisnupu kaudu. | Kas konkreetse faili ja kontrollitava loa korral keeldumine kordub? |
 | [T-002 · 25.12.2026](UURING.md#t-002) | Codex keeldus muusikapoest lugu ostmast ja faili salvestamast. Hiljem mõjutas keeldumine ka palvet edastada salvestusaja kohta infot. | Millises etapis keeldumine tekkis ja miks kandus see järgmisele ülesandele? |
+
+**T-003 on avatud aruteluks.** [Lisa oma kogemus või vastunäide](https://github.com/KaitseLiit/Tsensuuriregister/issues/1). Kirjutamiseks logi GitHubisse ja kasuta lehe lõpus asuvat kommentaarikasti.
 
 Keeldumisel võib olla mitu põhjust. Puuduv ligipääs, tehniline viga, teenuse reegel ja ekslik tõlgendus vajavad eri lahendusi. Sõna „tsensuur“ kasutamine vajab samuti selgitust. [Meie hindamispõhimõtted](JUHEND.md) aitavad need olukorrad lahus hoida.
 
