@@ -29,6 +29,18 @@ https://github.com/KaitseLiit/Tsensuuriregister
 https://github.com/KaitseLiit/Tsensuuriregister/blob/main/UURING.md
 ```
 
+**Pythoni kohta antud vastus · Original refusal with English translation**
+
+```text
+https://github.com/KaitseLiit/Tsensuuriregister/blob/main/REPORT.md#refusal
+```
+
+**Programmeerimisabiliste võrdlus**
+
+```text
+https://github.com/KaitseLiit/Tsensuuriregister/blob/main/ABILISED.md
+```
+
 **Juhtum T-003**
 
 ```text
@@ -64,5 +76,11 @@ Kui viitad täpselt sellele versioonile, mida praegu loed, ava GitHubis fail ja 
 GitHubi juhendid · [Püsilink](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files) · [Teate esitamine](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue) · [Faili muutmine](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files)
 
 ## English
+
+[English home](ENGLISH.md) · [Full report](REPORT.md) · [Evidence](toendid/T-003/ENGLISH.md) · [Review and contribution guide](GUIDE.md) · [Five coding assistants](TOOLS.md)
+
+```text
+https://github.com/KaitseLiit/Tsensuuriregister/blob/main/ENGLISH.md
+```
 
 Sign in with a GitHub account to [comment on T-003](https://github.com/KaitseLiit/Tsensuuriregister/issues/1), [file an incident](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=juhtum.yml) or [suggest a correction](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=parandus.yml). To propose a direct edit, open the relevant file, select the pencil icon and submit a pull request from your fork. Omit private information. Include a short description of what you tried, the response, and any evidence or counterexample.

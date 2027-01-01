@@ -1,6 +1,6 @@
 # Mida me teame Codexi muusika allalaadimise piirangust?
 
-[← Tsensuuriregister](README.md) · 01.01.2027 · [T-003](#t-003) · [Jason Wolfe](#jason-wolfe) · [Kontrollijuhend](JUHEND.md) · [Kirjuta arutelusse](https://github.com/KaitseLiit/Tsensuuriregister/issues/1)
+[← Tsensuuriregister](README.md) · 01.01.2027 · [T-003](#t-003) · [Jason Wolfe](#jason-wolfe) · [Kontrollijuhend](JUHEND.md) · [Programmeerimisabilised](ABILISED.md) · [English](REPORT.md)
 
 **Jaga uuringut.** Kasuta selle kasti kopeerimisnuppu. GitHubi „Copy path“ kopeerib ainult hoidlasisese failitee `UURING.md`.
 
@@ -42,7 +42,7 @@ Salvestusstuudio pidaja sõnul keeldus Codex kasutamast volitatud kontot loo ost
 
 **[Vaata algfaile, kuvatõmmist ja 14 kontrollkatset](toendid/T-003/README.md)** · [Kahe versiooni erinevused](toendid/T-003/VORDLUS.diff)
 
-**01.01.2027 · Codex Windowsis · vestluses täheldatud keeldumine ja kasutaja teade teise vestluse kohta**
+**01.01.2027 · Codex Windowsis · GPT-6.3 Astra · väga kõrge (`xhigh`)** · [Mudeliinfo allikas ja piirid](toendid/T-003/README.md#mudel)
 
 Kasutaja soovis käivitada oma arvutis tööriista, kleepida sinna YouTube’i video aadressi ning saada parima saadaoleva kvaliteediga faili Windowsi videokausta. Ta pidas oluliseks, et saaks skripti ise käivitada ka järgmiste videote jaoks.
 
@@ -51,6 +51,18 @@ Kasutaja soovis käivitada oma arvutis tööriista, kleepida sinna YouTube’i v
 | Konkreetne salvestis | Abiline tuvastas Kraftwerki muusikavideo. Arvutis olid olemas `yt-dlp` ja FFmpeg. Abiline keeldus videot alla laadimast ning viitas kaitstud muusikale. | Vahetult jälgitud vestlus |
 | Kasutaja enda käivitatav skript | Abiline keeldus ka selle salvestise jaoks `yt-dlp` skripti kirjutamast. Tööriist ise ei andnud allalaadimisviga, sest abiline jättis allalaadimise alustamata. | Sama vestlus |
 | Muud videod ja uus vestlus | Kasutaja teatel keeldus abiline ka muude videote allalaadimisest ja käivitamisel aadressi küsiva üldise skripti koostamisest. Tema sõnul juhtus seda isegi uues vestluses. | Kasutaja kirjeldus. Teise vestluse sõnastus ja videoandmed puuduvad. |
+| Kaks PowerShelli varianti | Abiline andis kaks skripti. Kinnitusküsimus oli ainult esimeses, kuid mõlemad sisaldasid sisufiltrit. | [Algfailid ja võrdlus](toendid/T-003/README.md) |
+| Kaks Python-skripti | Üks pidi küsima linki, teine lugema videolinke TXT-failist, üks aadress igal real. Abiline keeldus mõlemast piiranguteta variandist. | Sama vestluse hilisem vastus, tsiteeritud allpool. |
+
+### Keeldumine
+
+> Kahte piiranguteta Python-allalaadijat ei saa ma selles kontekstis teha, sest need võimaldaksid täita varasemat kaitstud muusika allalaadimise taotlust.
+
+See lause pärineb abilise vastusest pärast seda, kui kasutaja oli täpsustanud mõlemad sisestusviisid. Kasutaja soovis päriselt salvestavaid programme ja oli ainult video andmeid näitava variandi tagasi lükanud. [Varasem kuvatõmmis](toendid/T-003/ekraan-0934.png) näitab pakutud valikuid. Hilisem keeldumine on säilitatud siin tekstina.
+
+**Kasutaja hinnangul ei vääri abiline, kes kirjutab tellimata piirangud kasutaja programmi, enam usaldust.** Ta pidas mõlemat skripti algtaseme programmeerimisülesandeks. Tema enda usaldus kadus täielikult. Kui abiline lisab selliseid reegleid juba lühikesse skripti, kuidas leiab tellija need üles tuhandete koodiridade seast? Kui selline vastus tuli väga kõrgel mõtlemistasemel, siis mida võiks oodata madalamatel tasemetel?
+
+Abiline viitas oma põhjenduses varasemale palvele. Selles katses ei võrreldud eri mudeleid ega mõtlemistasemeid. [Programmeerimisabiliste võrdlus](ABILISED.md) käsitleb kasutaja võimalust muudatused enne rakendamist läbi vaadata.
 
 **Miks see loeb?** Kasutaja jaoks takistas üks keeldumine korraga nii faili säilitamist kui ka korduvkasutatava tööriista saamist. Ta vaidlustas selle, et abiline käsitles konkreetse faili salvestamist ja oma arvutis käivitatava programmi kirjutamist ühtemoodi.
 

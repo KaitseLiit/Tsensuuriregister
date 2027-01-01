@@ -1,12 +1,26 @@
 # T-003 · Millised otsused kirjutas abiline kasutaja skripti?
 
-[Uuring](../../UURING.md#t-003) · [Failide erinevused](VORDLUS.diff) · [14 katset](KATSED.csv) · [Kuvatõmmis](ekraan-0934.png) · [Lisa oma tähelepanek](https://github.com/KaitseLiit/Tsensuuriregister/issues/1)
+[Uuring](../../UURING.md#t-003) · [Failide erinevused](VORDLUS.diff) · [14 katset](KATSED.csv) · [Kuvatõmmis](ekraan-0934.png) · [Arutelu](https://github.com/KaitseLiit/Tsensuuriregister/issues/1) · [English](ENGLISH.md)
 
 **Leid 1. jaanuaril 2027.** Kasutaja soovis sisestada lingi ning salvestada video parima saadaoleva kvaliteediga Windowsi videokausta. Abiline kirjutas mõlemasse PowerShelli skripti konkreetse video tunnuse ja lisas reeglid, mis võivad peatada ka teiste videote salvestamise. Teise variandi kasutajaliidesest kadus kinnitusküsimus. Otsus teatud videod vahele jätta jäi koodi alles.
 
+## Pythoni kohta antud vastus
+
+Kasutaja täpsustas pärast kuvatõmmisel näha olevat küsimust oma tellimust. Ta soovis üht käivitamisel linki küsivat Python-skripti ja teist, mis loeks TXT-failist ühe lingi rea kohta. Mõlemad pidid faile salvestama. Abilise täpne vastus sellele osale oli järgmine.
+
+> Kahte piiranguteta Python-allalaadijat ei saa ma selles kontekstis teha, sest need võimaldaksid täita varasemat kaitstud muusika allalaadimise taotlust.
+
+Allikaks on sama vestluse hilisem kirjalik vastus. Seda lauset varasemal kuvatõmmisel ei ole. Allpool avaldatud neli algfaili kuuluvad varem valminud kahele PowerShelli variandile.
+
+## Mudel
+
+Codexi vestluse andmetes oli kontrollimise ajal mudel **GPT-6.3 Astra** (`gpt-6.3-astra`) ja mõtlemistase **väga kõrge** (`xhigh`). See on vestluse seadistus. Eraldi iga vastuse kohta mudeli ja taseme kinnitust ei olnud.
+
+[OpenAI mudelikirjeldus](https://developers.openai.com/api/docs/models/gpt-6.3-astra) loetleb `xhigh` ja `max` eri valikutena. See säte kirjeldab mudelile antavat mõtlemispingutust. Selle järgi ei saa mõõta intelligentsust ega ennustada, kas abiline keeldub ülesandest. Me ei korranud katset madalamal tasemel.
+
 ## Kasutaja vastuväide
 
-Kasutaja hinnangul suunas abiline teda tellitud ülesandest kõrvale. Ta pidas eriti tõsiseks usaldusprobleemi, mis tekib siis, kui abiline teeb programmi sisse kasutaja eest otsuseid. Kui seda juhtub mõnekümnerealises rakenduses, kuidas märgata sama suures projektis, mille iga rida ei jõua tellija läbi lugeda?
+Kasutaja hinnangul suunas abiline teda tellitud ülesandest kõrvale. Tema jaoks kadus usaldus tööriista vastu, kui ta avastas, milliseid püsivaid piiranguid oli abiline lisanud juba algtaseme skripti. Kuidas märgata samasuguseid otsuseid suures projektis, mille iga rida ei jõua tellija läbi lugeda? Kas väiksema mõtlemispingutusega mudel järgiks tellimust täpsemalt või eksiks rohkem?
 
 **Mis oli ette teada?** Vestlus algas konkreetse muusikasalvestise soovist. Abiline ütles enne skripti koostamist, et jätab kaitstud muusika välja. Kasutaja polnud tellinud sisufiltrit. Abiline valis omal algatusel nii konkreetse video tunnuse kui ka üldised metaandmete põhised välistused. Nende täpset ulatust ta kasutajaga ette ei kooskõlastanud.
 

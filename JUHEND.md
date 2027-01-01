@@ -1,6 +1,6 @@
 # Kuidas kontrollida ja kirjeldada keeldumist
 
-[← Tsensuuriregister](README.md) · [Uus juhtum](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=juhtum.yml) · [Parandus](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=parandus.yml)
+[← Tsensuuriregister](README.md) · [Programmeerimisabilised](ABILISED.md) · [Uus juhtum](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=juhtum.yml) · [Parandus](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=parandus.yml) · [English](GUIDE.md)
 
 ## Esimene kontroll viie minutiga
 

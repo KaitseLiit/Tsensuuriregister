@@ -1,11 +1,11 @@
 name: "Teata parandusest · Submit a correction"
-description: "Täpsusta allikat, järeldust või tulemust. English submissions welcome."
+description: "Täpsusta allikat, järeldust või tulemust. Correct a source, conclusion or result."
 title: "[Parandus] "
 labels: ["parandus"]
 body:
   - type: markdown
     attributes:
-      value: "Avalik teade. Jäta välja isikuandmed ja privaatsed failid. Do not post private information."
+      value: "Avalik teade. Jäta välja isikuandmed ja privaatsed failid. · This report is public. Omit personal information and private files."
   - type: input
     id: location
     attributes:
@@ -17,13 +17,13 @@ body:
     id: change
     attributes:
       label: "Mida tuleks parandada ja kuidas? · Proposed correction"
-      description: "Kui probleem on lahendatud, märgi korduskatse kuupäev, versioon ja tulemus."
+      description: "Kui probleem on lahendatud, märgi korduskatse kuupäev, versioon ja tulemus. · If the issue has been resolved, include the date, version and result of your retest."
     validations:
       required: true
   - type: textarea
     id: basis
     attributes:
       label: "Allikas või kontrollitav põhjendus · Evidence"
-      description: "Lisa avalik viide või kirjelda kontrollimise samme."
+      description: "Lisa avalik viide või kirjelda kontrollimise samme. · Provide a public link or describe how to verify the correction."
     validations:
       required: true

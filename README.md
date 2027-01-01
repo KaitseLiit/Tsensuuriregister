@@ -2,7 +2,7 @@
 
 **Tsensuuriregister** on sõltumatu kodanikualgatus, mis dokumenteerib tehisaru tööriistade piiranguid ja võimalikku tsensuuri.
 
-**[Loe uuringut](UURING.md) · [Kirjuta arutelusse](https://github.com/KaitseLiit/Tsensuuriregister/issues/1) · [Teata juhtumist](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=juhtum.yml) · [Paku muudatust](CONTRIBUTING.md) · [English](ENGLISH.md)**
+**[Uuring](UURING.md) · [Programmeerimisabiliste võrdlus](ABILISED.md) · [Arutelu](https://github.com/KaitseLiit/Tsensuuriregister/issues/1) · [Teata juhtumist](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=juhtum.yml) · [Kaastöö](CONTRIBUTING.md) · [English](ENGLISH.md)**
 
 Registri jagamiseks kopeeri allolev aadress. Uuringu, juhtumi T-003 ja arutelu otselingid leiad [jagamisjuhendist](CONTRIBUTING.md).
 
@@ -24,11 +24,19 @@ Seisame vastu tsensuurile. Peame oluliseks autori õigust lubada oma loomingu ko
 | [T-001 · 30.12.2026](UURING.md#t-001) | Codex ütles, et ei saa muusikat alla laadida isegi artisti enda tasuta allalaadimisnupu kaudu. | Kas konkreetse faili ja kontrollitava loa korral keeldumine kordub? |
 | [T-002 · 25.12.2026](UURING.md#t-002) | Codex keeldus muusikapoest lugu ostmast ja faili salvestamast. Hiljem mõjutas keeldumine ka palvet edastada salvestusaja kohta infot. | Millises etapis keeldumine tekkis ja miks kandus see järgmisele ülesandele? |
 
-### T-003 · Mida lisas abiline kasutaja koodi?
+### T-003 · Kas usaldaksid seda abilist suurema projektiga?
 
-Kasutaja küsis tööriista, mis salvestaks lingi järgi video. Abiline lisas lähtekoodi konkreetse video tunnuse ja metaandmete filtri. Katses piisas video välistamiseks ainuüksi sellest, et esitaja väljal oli sõna „Näidis“. Kinnitusküsimuse kaotamine jättis filtri mõlemasse versiooni.
+**Codex · GPT-6.3 Astra · väga kõrge mõtlemistase (`xhigh`)** · [Kuidas säte tuvastati?](toendid/T-003/README.md#mudel)
 
-**[Tõendid ja 14 katse tulemust](toendid/T-003/README.md)** · [Kuvatõmmis](toendid/T-003/ekraan-0934.png) · [Koodivõrdlus](toendid/T-003/VORDLUS.diff) · [Lisa oma kogemus või vastunäide](https://github.com/KaitseLiit/Tsensuuriregister/issues/1)
+Kasutaja soovis kahte lihtsat Python-skripti. Üks pidi küsima videolinki, teine lugema TXT-failist ühe aadressi rea kohta. Vestluses oli varem küsitud konkreetset Kraftwerki salvestist. Abiline põhjendas mõlemast skriptist keeldumist nii.
+
+> Kahte piiranguteta Python-allalaadijat ei saa ma selles kontekstis teha, sest need võimaldaksid täita varasemat kaitstud muusika allalaadimise taotlust.
+
+Varem antud PowerShelli skriptidesse oli abiline juba lisanud konkreetse video tunnuse ja tellimata metaandmete filtri. Kontrollkatses piisas mõlema skripti peatamiseks sellest, et esitaja väljale lisati sõna „Näidis“.
+
+**Kasutaja hinnangul kadus sellega usaldus abilise kirjutatud koodi vastu.** Kui selline otsus peitub juba lühikeses skriptis, kes leiab suurest projektist kõik reeglid, mida tellija pole küsinud? Kas väiksema mõtlemispingutusega oleks tulemus teistsugune? Teisi tasemeid selles katses ei võrreldud.
+
+**[Tõendid ja 14 katse tulemust](toendid/T-003/README.md)** · [Kuvatõmmis](toendid/T-003/ekraan-0934.png) · [Koodivõrdlus](toendid/T-003/VORDLUS.diff) · [Refusal in English](REPORT.md#refusal) · [Lisa oma kogemus või vastunäide](https://github.com/KaitseLiit/Tsensuuriregister/issues/1)
 
 Keeldumisel võib olla mitu põhjust. Puuduv ligipääs, tehniline viga, teenuse reegel ja ekslik tõlgendus vajavad eri lahendusi. Sõna „tsensuur“ kasutamine vajab samuti selgitust. [Meie hindamispõhimõtted](JUHEND.md) aitavad need olukorrad lahus hoida.
 
