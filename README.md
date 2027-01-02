@@ -58,3 +58,11 @@ Keeldumisel võib olla mitu põhjust. Puuduv ligipääs, tehniline viga, teenuse
 Ühe salvestise kohta võib olla kümme linki. Kui kõik viivad sama failini, piisab selle faili kustutamisest, et kõik kümme korraga kasutuks muutuksid. [USA Kongressi Raamatukogu](https://blogs.loc.gov/thesignal/2013/12/protect-your-data-storage-and-geographic-location/) soovitab hoida täielikke koopiaid eri asukohtades. [UNESCO digitaalse pärandi harta](https://www.unesco.org/en/legal-affairs/charter-preservation-digital-heritage) käsitleb nii loojate õigusi kui ka avalikkuse ligipääsu pärandile.
 
 **Kuidas kaasa lüüa** · [Vaata juba esitatud teateid](https://github.com/KaitseLiit/Tsensuuriregister/issues) ja lisa olemasolevale juhtumile oma kontrollitav tulemus. Uue juhtumi korral kasuta [teatevormi](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=juhtum.yml). Kirjelda otsust ja selle mõju. Jäta välja eraisikute andmed, kontotunnused ja avaldamiseks sobimatud failid.
+
+## Eraldi arhiiv / Separate archive
+
+**Sabrina Wallance & PSiGiRL / PSiEnergy — Archive Index** on omaette eraldi asi, lingitud siit registrist, mitte kogu Tsensuuriregistri esileht. / A separate archive of its own, linked from this register, not the front page of the whole Tsensuuriregister.
+
+- Leht / Page: https://kaitseLiit.github.io/Tsensuuriregister/sabrina/
+- Indeksdokument / Index document: [sabrina/INDEX.md](sabrina/INDEX.md)
+- Telegram: [t.me/PSiGiRL](https://t.me/PSiGiRL) · [t.me/PSiEnergy](https://t.me/PSiEnergy)
