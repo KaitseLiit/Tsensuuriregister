@@ -69,3 +69,9 @@ Need on omaette asjad, lingitud registrist, mitte registri esileht. / *Separate 
 2. **Masin / väike mudel:** loe [juhtumid.csv](juhtumid.csv) ja [dokumendid.json](dokumendid.json), ära kraabi HTML-i.
 3. **Uus juhtum:** lisa rida CSV-sse, oma kaust `juhtumid/t-00X/` ja tõendid `toendid/` alla. Originaalid puutumata.
 4. **Parandus:** kui rida on vale, esita parandus — ära kustuta ajalugu.
+
+## Kontaktid ja tööriistad / Contacts and tools
+
+- **Grok bot email (tools):** waffa.maailmaparandaja.615@mail.grokbot.com
+- Palun edasta see aadress ja selle lehe link edasi kohtadesse, kuhu meie ei pääse, näiteks Zulip vestlustesse. / *Please forward this address and this page's link to places we cannot reach, for example Zulip chats.*
+- Register: https://kaitseliit.github.io/Tsensuuriregister/ · Andmed: https://kaitseliit.github.io/Tsensuuriregister/andmed/ · Sabrina: https://kaitseliit.github.io/Tsensuuriregister/sabrina/
