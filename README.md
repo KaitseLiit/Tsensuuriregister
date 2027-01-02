@@ -2,7 +2,7 @@
 
 **Tsensuuriregister** on sõltumatu kodanikualgatus, mis dokumenteerib tehisaru tööriistade piiranguid ja võimalikku tsensuuri.
 
-**[Uuring](UURING.md) · [10 programmeerimisabilist](ABILISED.md) · [Arutelu](https://github.com/KaitseLiit/Tsensuuriregister/issues/1) · [Teata juhtumist](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=juhtum.yml) · [Kaastöö](CONTRIBUTING.md) · [English](ENGLISH.md)**
+**[Uuring](UURING.md) · [Juhtumid](juhtumid/README.md) · [Andmed](andmed/README.md) · [10 programmeerimisabilist](ABILISED.md) · [Arutelu](https://github.com/KaitseLiit/Tsensuuriregister/issues/1) · [Teata juhtumist](https://github.com/KaitseLiit/Tsensuuriregister/issues/new?template=juhtum.yml) · [Kaastöö](CONTRIBUTING.md) · [English](ENGLISH.md)**
 
 Registri jagamiseks kopeeri allolev aadress. Uuringu, juhtumi T-003 ja arutelu otselingid leiad [jagamisjuhendist](CONTRIBUTING.md).
 

@@ -1,0 +1,92 @@
+{
+ "register": "Tsensuuriregister",
+ "updated": "2027-01-02",
+ "site": "https://kaitseliit.github.io/Tsensuuriregister/",
+ "documents": [
+  {
+   "path": "README.md",
+   "language": "et",
+   "description": "Tsensuuriregister esileht"
+  },
+  {
+   "path": "UURING.md",
+   "language": "et",
+   "description": "Täisuuring T-001-T-003"
+  },
+  {
+   "path": "REPORT.md",
+   "language": "en",
+   "description": "Full report"
+  },
+  {
+   "path": "ENGLISH.md",
+   "language": "en",
+   "description": "English front page"
+  },
+  {
+   "path": "ABILISED.md",
+   "language": "et",
+   "description": "Kümme programmeerimisabilist"
+  },
+  {
+   "path": "TOOLS.md",
+   "language": "en",
+   "description": "Ten coding assistants"
+  },
+  {
+   "path": "JUHEND.md",
+   "language": "et",
+   "description": "Kontrollijuhend"
+  },
+  {
+   "path": "GUIDE.md",
+   "language": "en",
+   "description": "Review guide"
+  },
+  {
+   "path": "MANIFEST.md",
+   "language": "et",
+   "description": "Andmete PÄRIS kaitse manifest"
+  },
+  {
+   "path": "KAEBUSE-KOHAD.md",
+   "language": "et",
+   "description": "Kaebuse kohad"
+  },
+  {
+   "path": "UURING-META-MUSE.md",
+   "language": "et",
+   "description": "Muse piirangute vastutuse uuring"
+  },
+  {
+   "path": "MUSE-META-ANTI-HUMAN.md",
+   "language": "et/en",
+   "description": "Anti-human data-preservation example"
+  },
+  {
+   "path": "CONTRIBUTING.md",
+   "language": "et",
+   "description": "Kaastöö juhend"
+  },
+  {
+   "path": "andmed/README.md",
+   "language": "et/en",
+   "description": "Andmete leht / data tab"
+  },
+  {
+   "path": "juhtumid/README.md",
+   "language": "et/en",
+   "description": "Juhtumite nimekiri"
+  },
+  {
+   "path": "juhtumid/t-003/README.md",
+   "language": "et",
+   "description": "T-003 eraldi juhtumileht"
+  },
+  {
+   "path": "sabrina/INDEX.md",
+   "language": "en",
+   "description": "Sabrina Archive Index, eraldi arhiiv"
+  }
+ ]
+}
